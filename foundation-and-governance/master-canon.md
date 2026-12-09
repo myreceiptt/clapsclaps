@@ -175,3 +175,7 @@ Snapshot audit 8 Desember 2026: repo source tersedia; Preview CLI READY; Supabas
 Versi 0.1 tidak menggantikan sumber asli. Setelah tim menyetujui, catat versi 1.0, tanggal, pihak menyetujui, perubahan dan keputusan tertunda di Decision Register. Versi lama dipertahankan dalam Git history. Perubahan strategis tidak dilakukan diam-diam.
 
 ***
+
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
+
+***
