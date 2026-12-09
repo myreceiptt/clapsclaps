@@ -83,7 +83,7 @@ Setiap PIC memberi update singkat saat milestone atau blocker: selesai + bukti, 
 
 ## 6. Handoff dan acceptance
 
-Work Brief memiliki tujuan, out-of-scope, PIC, reviewer, target, budget, dependency, bukti dan acceptance. PIC menerima atau mengajukan estimasi/batas. Reviewer memeriksa bukti pada commit/deployment/version tepat, bukan sekadar chat “done”. Jika belum lulus, buat tindakan terukur. Tidak ada release atau expenditure tanpa izin. Lihat [Execution Templates](project-management/execution-templates.md).
+Work Brief memiliki tujuan, out-of-scope, PIC, reviewer, target, budget, dependency, bukti dan acceptance. PIC menerima atau mengajukan estimasi/batas. Reviewer memeriksa bukti pada commit/deployment/version tepat, bukan sekadar chat “done”. Jika belum lulus, buat tindakan terukur. Tidak ada release atau expenditure tanpa izin. Lihat [Execution Templates](../project-management/execution-templates.md).
 
 
 ***
