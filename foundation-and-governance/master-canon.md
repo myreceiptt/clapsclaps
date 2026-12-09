@@ -155,7 +155,7 @@ Phase 1–5 dapat berjalan paralel sesuai dependensi. MVP tidak perlu menunggu m
 
 ## 14. Funding & Partnership Strategy
 
-Satu proposisi, satu data room terkendali, satu relationship owner per peluang. Pumpung dan Hendra memimpin bersama; Vanny membawa evidence masalah, metode dan dampak; Barkah demo dan evidence teknologi; v11.47 menyelaraskan produk, model keuangan dan mandat negosiasi. Materi funding mengikuti status aktual. Pertimbangkan halaman funding/partnership pada webapp sebagai usulan pasca gate; tidak memuat penawaran investasi publik atau menerima dana sebelum review legal dan persetujuan. Lihat [Funding Playbook](business-and-creative-economy/funding-and-partnership-playbook.md).
+Satu proposisi, satu data room terkendali, satu relationship owner per peluang. Pumpung dan Hendra memimpin bersama; Vanny membawa evidence masalah, metode dan dampak; Barkah demo dan evidence teknologi; v11.47 menyelaraskan produk, model keuangan dan mandat negosiasi. Materi funding mengikuti status aktual. Pertimbangkan halaman funding/partnership pada webapp sebagai usulan pasca gate; tidak memuat penawaran investasi publik atau menerima dana sebelum review legal dan persetujuan. Lihat [Funding Playbook](../business-and-creative-economy/funding-and-partnership-playbook.md).
 
 ## 15. Success Indicators
 
@@ -163,7 +163,7 @@ Indikator awal (target numerik belum ditetapkan): keluarga paham dapat mulai tan
 
 ## 16. Current State & Immediate Mandates
 
-Snapshot audit 8 Desember 2026: repo source tersedia; Preview CLI READY; Supabase 4 migrasi, 4 tabel aplikasi ber-RLS; Git auto-deploy BLOCKED, Security Advisor menemukan `activity_summary`, beberapa izin aset belum dikonfirmasi. Phase 0 12/14 milestone (85,7%) dengan batas Preview; ratifikasi kolektif dan acceptance belum. MVP internal review, fitur baru ditahan. Workstream B 5/14 (35,7%), paused; C formal planning. Target rapat: Master Canon dan mandat disepakati/daftar keberatan, kandidat review ditetapkan, temuan memiliki PIC dan disposition, keputusan Phase 0 tercatat. Lihat [Master Tracker](project-management/master-tracker.md) dan [Phase 0 Acceptance](project-management/phase-0-acceptance.md).
+Snapshot audit 8 Desember 2026: repo source tersedia; Preview CLI READY; Supabase 4 migrasi, 4 tabel aplikasi ber-RLS; Git auto-deploy BLOCKED, Security Advisor menemukan `activity_summary`, beberapa izin aset belum dikonfirmasi. Phase 0 12/14 milestone (85,7%) dengan batas Preview; ratifikasi kolektif dan acceptance belum. MVP internal review, fitur baru ditahan. Workstream B 5/14 (35,7%), paused; C formal planning. Target rapat: Master Canon dan mandat disepakati/daftar keberatan, kandidat review ditetapkan, temuan memiliki PIC dan disposition, keputusan Phase 0 tercatat. Lihat [Master Tracker](../project-management/master-tracker.md) dan [Phase 0 Acceptance](../project-management/phase-0-acceptance.md).
 
 ## Appendix — Sources & Change Control
 
