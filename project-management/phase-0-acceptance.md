@@ -1,7 +1,6 @@
 ---
 description: >-
-  Not because BANANOW refuses to be serious. But because life is already serious
-  enough.
+  ACCEPTED hanya bila foundation gates dipenuhi dan tidak ada blocker kritis tak terkendali.
 layout:
   width: default
   title:
@@ -24,132 +23,71 @@ layout:
     visible: true
 ---
 
-# 👏 Phase 0 Acceptance
+# 👏 CLAPS Phase 0 — Acceptance & Release Boundaries
 
-Playing is the first rhythm of BANANOW LAND.
+**ID:** CLAPS-F0-001 · v0.1 · 9 Desember 2026 · **Pending**
 
-Not because BANANOW refuses to be serious.
+## Evidence from last audit (8 Dec 2026)
 
-But because life is already serious enough.
+| Area | Evidence | Verification |
+| --- | --- | --- |
+| Repository | `clapsoioi/claps`, 2,201 KB, default `develop`, private, myreceiptt/ludioo write | Connector verified |
+| Source baseline | `develop` documented at `62523c8`; candidate branch `codex/claps-pilot-candidate`; `a869679` docs iPhone retest | Repo/docs reviewed |
+| Candidate | `522e0f6` reported tested; [pilot alias](https://claps-pilot-clapsoioi.vercel.app/) resolved to [CLI Preview](https://claps-6zpvvm17y-clapsoioi.vercel.app/) READY at audit; CLI metadata did not establish SHA independently | Deployment verified, SHA from Barkah docs |
+| Vercel | 12 records: 6 READY CLI/Preview, 6 BLOCKED Git, including production attempt from develop; custom domain verified | Connector verified |
+| Supabase | CLAPS / claps-pilot, Singapore, Free, project `sgnxuhfcmnlbkcniizln`; 4 migrations, 4 tables RLS-enabled | Connector verified |
+| Connectivity | `/api/health` db:true, Studio draft/revision/publish/withdraw tests | Barkah evidence, not rerun by AI |
+| iPhone | iPhone 13, iOS 27.0.1 PWA offline and R6 re-test passed | Barkah report; Android physical pending |
+| Access | GitHub write verified, Supabase Admin/Vercel operator access confirmed by Owner | Mixed evidence |
+| Security | Advisor ERROR on public.activity_summary; authenticated SELECT grant observed, not proof of leakage; WARN password protection | Connector verified; authorization test required |
+| Content | 5 draft slots; Camp/Gut Quest permission unconfirmed per report | Source documentation |
 
-Playing is how humans explore.
+Evidence: [progress](https://github.com/clapsoioi/claps/blob/codex/claps-pilot-candidate/memory-bank/progress.md), [acceptance](https://github.com/clapsoioi/claps/blob/codex/claps-pilot-candidate/memory-bank/acceptance-criteria.md), [R6 epic](https://github.com/clapsoioi/claps/issues/1), [Vercel project](https://vercel.com/clapsoioi/claps), [Supabase view lint](https://supabase.com/docs/guides/database/database-linter?lint=0010_security_definer_view). Internal evidence, not public publication content.
 
-Playing is how children learn.
+## Foundation closure gate
 
-Playing is how creators test ideas.
+| ID | Kriteria | PIC | Bukti yang dibutuhkan |
+| --- | --- | --- | --- |
+| F0-C01 | Master Canon dan mandat disepakati | Core Leadership | Notulen, versi, approvers |
+| F0-C02 | MVP review candidate immutable dan scope jelas | v11.47/Barkah | SHA, URL, build timestamp, access, feature hold |
+| F0-C03 | activity_summary ditinjau | Barkah | Penjelasan, role tests dan disposition; mitigasi/isolasi untuk review internal; perbaikan sebelum pilot eksternal |
+| F0-C04 | Access/governance policy | v11.47 | Mandat inti, future role-based access, authority tercatat; Owner confirmed |
+| F0-C05 | Hobby workflow dan batas eligibility | v11.47/Barkah | CLI/Git policy, branch targets, no spend, next test; jangan klaim auto-deploy PASS sebelum bukti |
+| F0-C06 | Remaining work assigned | Core Leadership | Work Brief PIC/reviewer/deadline/gate |
+| F0-C07 | Phase 0 sign-off | v11.47 setelah alignment | Keputusan eksplisit dan bukti |
 
-Playing is how communities become less stiff.
+**Pilihan keputusan:** ACCEPTED hanya bila foundation gates dipenuhi dan tidak ada blocker kritis tak terkendali. CONDITIONAL / PENDING bila review internal boleh berjalan tetapi bukti/mitigasi belum tersedia; tulis syarat, pemilik, tenggat dan larangan. NOT ACCEPTED bila scope atau keamanan tidak cukup jelas. Phase 0 acceptance tidak mengizinkan public/Production release. Jangan menurunkan standar demi angka 100%.
 
-Playing is how people enter something new without feeling crushed by the need to master it immediately.
+## Public repository change checklist (INF-015)
 
-In BANANOW LAND, play is not treated as childish.
+Vercel docs menyatakan collaboration untuk public repos gratis; ketentuan private repo Hobby membatasi commit author. Publikasi dapat membantu tetapi tidak menjamin deployment atau mengubah batas personal/noncommercial. GitHub visibility public membuka source/history, fork dan Actions logs. Sebelum visibility diubah:
 
-Play is treated as a living method.
+- [ ] Barkah inventaris seluruh branch/tag/history, assets, docs, artifacts, issues/PR, Actions logs dan data uji; secret scan termasuk history, cek PII, internal URLs dan log sensitif. Catat hasil tanpa menyalin rahasia.
+- [ ] Vanny/rights owners menyetujui distribusi tiap aset/materi; pisahkan karya belum diizinkan (termasuk riwayat jika perlu dengan rencana terkoordinasi). Menghapus file pada commit terbaru tidak menghapus riwayat.
+- [ ] Tentukan lisensi kode/konten; public visibility bukan otomatis open source. Pertimbangkan fork/download yang tidak dapat ditarik sepenuhnya.
+- [ ] Barkah siapkan branch policy: `develop` integrasi, candidate preview, `main` production (buat hanya sesuai persetujuan), target Vercel benar, no unintended public release; cek workflow permission, fork PR dan secrets.
+- [ ] v11.47 menyetujui hasil audit dan melakukan perubahan visibility; jangan publikasi bila masih ada temuan penghalang.
+- [ ] Uji push asli `ludioo` pada branch uji disetujui, deployment Preview READY, SHA cocok, health dan smoke test; pastikan tidak ada deployment Production. Uji production pipeline saat release gate terbuka. Jika gagal, catat penyebab, pilih workflow sah/alternatif gratis; jangan menyamarkan author atau mengakali plan.
 
-A way to approach the future with curiosity instead of fear.
+Sumber: [GitHub visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility), [Vercel collaboration](https://vercel.com/docs/deployments/troubleshoot-project-collaboration), [Vercel Hobby](https://vercel.com/docs/plans/hobby), [Vercel fair use](https://vercel.com/docs/limits/fair-use-guidelines). Untuk pilot bisnis, verifikasi eligibility atau pilih hosting yang mengizinkan penggunaan; upgrade tidak disetujui. Jika tidak layak, hentikan penggunaan untuk tujuan itu.
 
-## Play as Creative Oxygen
+## Review internal vs pilot eksternal
 
-Every Crop needs air.
+Review sekarang hanya tim, memakai data sintetis, tanpa mempublikasikan konten berizin tidak jelas. Pin URL dan SHA kandidat; keluarga mencoba tanpa login. Cek Reflection Cards, Learning Camps pasar → Open Thinking, Renungan → Journal, Smart Happy Menu, PWA/offline. Studio review memakai akun/peran uji terpisah yang diizinkan; Editor ajukan draf, Reviewer minta revisi, Editor lihat catatan. Android fisik, content review/rights, role tests, Google OAuth scope, privacy, security remediation, safe hosting, production environment/backup, dan approval merupakan pekerjaan readiness/production, bukan klaim sudah lulus.
 
-For BANANOW, play is creative oxygen.
+## Sign-off (isi saat ada bukti)
 
-Without play, everything becomes too dry.
+- Kandidat disepakati: TBD (SHA / deployment / URL / tanggal)
+- Master Canon versi: TBD
+- Core Leadership approval: v11.47 TBD; Vanny TBD; Pumpung TBD; Hendra TBD
+- Barkah technical acknowledgment: TBD
+- F0-C01–C07 evidence/disposition: TBD
+- Keputusan Phase 0: TBD (ACCEPTED / CONDITIONAL / NOT ACCEPTED)
+- Pekerjaan diteruskan dan gate: TBD
+- Otorisasi v11.47 dan tanggal: TBD
 
-Education becomes pressure.
+***
 
-Technology becomes intimidation.
-
-Work becomes only survival.
-
-Community becomes administration.
-
-Culture becomes content.
-
-Play brings the field back to life.
-
-It gives people permission to try strange ideas, ask simple questions, make small mistakes, laugh at confusion, and discover new paths.
-
-Sometimes, a serious thing can only be approached safely through a playful door.
-
-## Playing with the Future
-
-The future can sound heavy.
-
-AI.
-
-Blockchain.
-
-Wallets.
-
-NFTs.
-
-Digital identity.
-
-Automation.
-
-Ownership.
-
-On-chain records.
-
-Machine assistance.
-
-Decentralized participation.
-
-For many people, these words do not feel inviting.
-
-They feel like a wall.
-
-BANANOW wants to turn that wall into a field.
-
-Playing helps people meet future technology without needing to pretend they already understand everything.
-
-A person can play with AI by asking questions, writing, reflecting, creating, organizing ideas, or exploring family support.
-
-A person can play with Web3 by learning what a wallet is, what an NFT means, what on-chain memory can represent, and how digital participation can be recorded.
-
-Play does not remove risk.
-
-Play makes the first step less lonely.
-
-## Playing in the Real World
-
-BANANOW play is not only digital.
-
-The LAND also grows in the Universe of Reality.
-
-Play can happen through skate sessions, art, music, classes, events, community games, family activities, and small rituals that help people reconnect.
-
-A playful program can still teach discipline.
-
-A playful class can still carry serious knowledge.
-
-A playful community can still build useful things.
-
-That is the BANANOW way:
-
-light in the hand,
-
-serious in the roots.
-
-## The Responsibility of Play
-
-Playing does not mean being careless.
-
-A playful LAND still needs boundaries.
-
-A playful person still needs responsibility.
-
-A playful community still needs care.
-
-BANANOW does not use play to avoid reality.
-
-BANANOW uses play to survive reality, understand reality, and improve reality without losing warmth.
-
-Play is how we begin.
-
-Play is how we return.
-
-Play is how the banana keeps smiling even when the season is strange.
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
 
 ***
