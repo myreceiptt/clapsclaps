@@ -1,13 +1,7 @@
 ---
 description: The Green Print of BANANOW LAND is the root document of BANANOW LAND.
-cover: .gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

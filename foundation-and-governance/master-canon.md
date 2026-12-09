@@ -2,14 +2,8 @@
 description: >-
   BANANOW LAND exists as a playful answer so everyone feels invited to grow with
   it.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

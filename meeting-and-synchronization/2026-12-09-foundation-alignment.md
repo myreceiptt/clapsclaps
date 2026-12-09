@@ -2,14 +2,8 @@
 description: >-
   BANANOW does not want work to become a cold machine. But the goal is still
   human growth.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

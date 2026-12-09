@@ -2,14 +2,8 @@
 description: >-
   BANANOW believes that nobody should be made to feel late just because the
   world keeps changing.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

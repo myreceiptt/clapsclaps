@@ -2,14 +2,8 @@
 description: >-
   The brands, programs, media, tools, services, and experiments that grow from
   the soil.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

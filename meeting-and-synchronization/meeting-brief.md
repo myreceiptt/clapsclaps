@@ -2,14 +2,8 @@
 description: >-
   The BANANOW ecosystem may change. But the ecosystem should always protect the
   same spirit.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

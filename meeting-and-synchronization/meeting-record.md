@@ -1,13 +1,7 @@
 ---
 description: BANANOW cannot control every season. But BANANOW can prepare its soil.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

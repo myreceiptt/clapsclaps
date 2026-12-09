@@ -2,14 +2,8 @@
 description: >-
   This map is not a rigid corporate chart. It is a living way to understand how
   BANANOW grows.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:

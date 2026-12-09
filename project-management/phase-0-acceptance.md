@@ -2,14 +2,8 @@
 description: >-
   Not because BANANOW refuses to be serious. But because life is already serious
   enough.
-cover: ../.gitbook/assets/bananow-land.jpeg
-coverY: 474.7474747474747
 layout:
   width: default
-  cover:
-    visible: true
-    size: hero
-    mask: none
   title:
     visible: true
   description:
