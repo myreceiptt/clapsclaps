@@ -1,5 +1,5 @@
 ---
-description: In BANANOW LAND, the digital world and the real world are not enemies.
+description: Setiap lead dapat membentuk timnya dalam mandat yang disepakati.
 layout:
   width: default
   title:
@@ -22,81 +22,72 @@ layout:
     visible: true
 ---
 
-# 👏 Operating Model
+# 👏 CLAPS Operating Model
 
-**BANANOW LAND** is the world, field, and portal where BANANOW grows.
+**ID:** CLAPS-OM-001 · v0.1 · 9 Desember 2026 · Untuk ratifikasi
 
-It is a playful place for creative people, families, learners, builders, Web3-curious humans, AI-curious humans, and everyday people who want to understand the future without leaving their warmth behind.
+## 1. Mandat dan akuntabilitas
 
-The LAND is not only a website.
+| Domain | Lead / PIC | Mitra kerja | Hak keputusan |
+| --- | --- | --- | --- |
+| Product, roadmap, architecture, AI | v11.47 | Vanny, Barkah, Pumpung/Hendra | Scope dalam canon; lintas domain dibahas bersama |
+| Filosofi, program, konten, kualitas | Vanny | v11.47, editor/peninjau, Barkah | Kelayakan metodologi dan konten; izin kreator terpisah |
+| Business, partnership, creative economy | Pumpung & Hendra, setara | v11.47, Vanny | Strategi disetujui; satu PIC per peluang |
+| Funding | Pumpung & Hendra bersama | v11.47 (produk/anggaran), Vanny (impact), Barkah (demo) | Tidak mengikat pendanaan tanpa otorisasi |
+| Engineering | Barkah, langsung di bawah v11.47 | Tim teknis yang ditunjuk | Memilih cara teknis dalam scope; eskalasi perubahan material |
+| AI-assisted orchestration | v11.47 dengan dukungan AI | Seluruh PIC | AI menyiapkan analisis; manusia mengotorisasi |
 
-It is a growing field of culture, community, education, technology, and real-world programs.
+Setiap lead dapat membentuk timnya dalam mandat yang disepakati. Pembagian Pumpung/Hendra tidak diasumsikan dari kompetensi atau relasi yang belum diketahui; bagi berdasarkan peluang aktual. Jabatan legal, struktur saham, gaji, kontrak dan hak tanda tangan belum ditetapkan. Barkah menjalankan mandat teknologi sebagai bagian dari Prof. NOTA; akses inti v11.47/Barkah dibatasi pada keduanya, SDM selanjutnya role-based. Peran infrastruktur berbeda dari peran aplikasi Studio editor/reviewer.
 
-BANANOW uses words like LAND, soil, seed, crop, Sprout, Head, and Farmer because growth takes care. Nothing healthy grows only because it is announced. It needs time, rhythm, water, sunlight, patience, and people who are willing to tend the field.
+## 2. Decision rights (usulan ratifikasi)
 
-In BANANOW LAND, the digital world and the real world are not enemies.
+- Operasional rutin dalam scope: PIC domain memutuskan dan mencatat hasil.
+- Lintas domain/strategi, perubahan canon, bisnis, IP, perlindungan anak/data: Core Leadership menyelaraskan bersama; pemilik hak dan otoritas terkait menyetujui.
+- Pengeluaran, kontrak, komitmen pendanaan, production release, publikasi repo: persetujuan eksplisit v11.47 dan/atau pihak berwenang secara legal; izin kreator/pihak ketiga tetap diperlukan.
+- Insiden keamanan: hentikan risiko, eskalasi segera ke v11.47/Barkah, catat tindakan. Jangan menunggu rapat rutin.
+- Jika belum sepakat: catat opsi, alasan, PIC mencari bukti, deadline keputusan. Diam bukan persetujuan. Aturan voting belum ditetapkan; sepakati malam ini bila diperlukan.
 
-The digital world is where stories, tools, communities, wallets, AI assistants, on-chain records, and media can live.
+## 3. Siklus SIT–TALK–ACTION–REPEAT
 
-The real world is where families, bodies, places, programs, sports, schools, work, and daily life keep everything grounded.
+| Langkah | Input | Output | Penanggung jawab |
+| --- | --- | --- | --- |
+| Sit/Talk | Feedback WhatsApp, evidence, kebutuhan | Opsi dan rekomendasi | v11.47 + AI / lead domain |
+| Decide | Opsi, risiko, batas | ID keputusan, status, approver | Pemilik mandat / Core Leadership |
+| Record | Keputusan aktual | Canon/Decision Register, versi | v11.47 / PIC dokumentasi |
+| Sync | Link dokumen berlaku | Tim paham perubahan dan dampak | v11.47 |
+| Action | Work Brief disetujui | Ticket / artefak / milestone | PIC |
+| Review | Evidence, demo, laporan | Accept/revise/blocked | Reviewer dalam brief |
+| Repeat | Feedback dan hasil | Keputusan baru jika perlu | Semua sesuai mandat |
 
-BANANOW grows between both.
+Status keputusan: DRAFT, PROPOSED, APPROVED, FROZEN, SUPERSEDED. Status pekerjaan: PENDING, IN EXECUTION, BLOCKED, IMPLEMENTED, ACCEPTED. Jangan mencampur keduanya. FROZEN hanya berubah melalui record baru; issue closed bukan otomatis release approved.
 
-We sometimes call the digital world the **0101 Universe**.
+## 4. Dokumentasi dan sistem kebenaran
 
-We call the physical world the **Universe of Reality**.
+| Tempat | Fungsi | Batas |
+| --- | --- | --- |
+| Chat v11.47 + AI | Riset, orkestrasi, audit, penyusunan keputusan | Bukan satu-satunya penyimpan keputusan |
+| WhatsApp grup CLAPS | Diskusi leadership, feedback dan sync | Keputusan material dipindah ke canonical record |
+| WhatsApp Barkah | Koordinasi teknis | Tidak mengganti issue dan release evidence |
+| GitHub–GitBook `baca.endhonesa.com` | Canon, keputusan, tracker, brief, sync report, feedback | Audience sesuai izin; publikasi hanya versi yang diizinkan |
+| Google Drive CLAPS | Arsip PDF, HTML, artwork, desain, rekaman dan bukti | Link dari record; akses, lisensi dan provenance tercatat |
+| GitHub aplikasi | Source, migrations, issues, PR, CI, technical ADR | Tidak menaruh dokumen rahasia/artefak tak berizin di repo publik |
+| Vercel | Deployment dan evidence runtime | Preview ≠ Production |
+| Supabase | Backend, katalog, Studio auth, database | Data keluarga lokal dalam MVP; lingkungan nyata bukan eksperimen bebas |
+| AI gateway/third parties | Layanan jika dibutuhkan | Evaluasi data, budget, akses dan exit plan dahulu |
 
-BANANOW LAND stands between them as a playful bridge.
+ID: CLAPS-MC, OM, DR, MT, F0, WB, SR, FR, FUND, MEET. Gunakan versi, tanggal WIB, status, PIC, approver dan referensi. File stabil terpisah dari log yang berubah. Link artefak Drive dengan ID/version/checksum bila relevan. Jangan menduplikasi sumber kebenaran; record keputusan menentukan arah, repo aplikasi menentukan implementasi aktual.
 
-Yes, Web3 this, Web3 that.
+## 5. Ritme koordinasi (usulan)
 
-Yes, AI this, AI that.
+Setiap PIC memberi update singkat saat milestone atau blocker: selesai + bukti, next, blocker, kebutuhan keputusan. Sinkronisasi kelompok berkala sesuai jadwal yang disepakati (usulan mingguan); eskalasi material segera. v11.47 menerbitkan Sync Report setelah keputusan. Meeting berikutnya dimulai dari tracker terakhir, bukan mengulang visi. Ide baru masuk Feedback Register/backlog; tidak menyela epic kecuali risiko kritis atau change request disetujui. Gunakan ID teknis Barkah yang sudah ada (`A2`, `B2`, `C3`, `D4`, `E4`, `R6`, dst); ID strategis merujuk issue teknis.
 
-Yes, the future can sound complicated.
+## 6. Handoff dan acceptance
 
-Take it easy.
+Work Brief memiliki tujuan, out-of-scope, PIC, reviewer, target, budget, dependency, bukti dan acceptance. PIC menerima atau mengajukan estimasi/batas. Reviewer memeriksa bukti pada commit/deployment/version tepat, bukan sekadar chat “done”. Jika belum lulus, buat tindakan terukur. Tidak ada release atau expenditure tanpa izin. Lihat [Execution Templates](project-management/execution-templates.md).
 
-BANANOW is not here to push people into technology with fear, pressure, or hype.
 
-BANANOW is here to make the next layers of the web feel as friendly as peeling a banana.
+***
 
-The LAND grows through the **Future Literacy Layer (Web3 & AI)**:
-
-* AI for thinking, creating, learning, assisting, and caring.
-* Web3 and blockchain for verifying, owning, recording, coordinating, and decentralizing participation.
-
-But technology is not the whole LAND.
-
-The LAND also grows through:
-
-* stories,
-* classes,
-* games,
-* programs,
-* family support,
-* creative economy,
-* media,
-* community rituals,
-* and real-world participation.
-
-BANANOW LAND wants to become a friendly neighborhood from the future layers of the web.
-
-A place where people can play without feeling childish.
-
-Learn without feeling late.
-
-Work without losing their dignity.
-
-And grow without pretending to be less human.
-
-Always embrace all sides of yourself.
-
-Let’s have fun, grow, and thrive together.
-
-On-chain when useful.
-
-AI-assisted when helpful.
-
-Human first, always.
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
 
 ***
