@@ -1,5 +1,5 @@
 ---
-description: BANANOW cannot control every season. But BANANOW can prepare its soil.
+description: Jangan menerbitkan notulen internal ke GitBook publik tanpa penyaringan.
 layout:
   width: default
   title:
@@ -22,104 +22,73 @@ layout:
     visible: true
 ---
 
-# 👏 Meeting Record
+# 👏 CLAPS Meeting Record — 9 Desember 2026
 
-**Future Proof Crops** are the crops prepared to grow through future changes.
+**ID:** CLAPS-MEET-20261209-REC · **Status:** TEMPLATE / belum ada hasil rapat
 
-They are not called future proof because they can predict everything.
+Waktu aktual: TBD WIB · Tempat: Google Meet · Notulis: TBD
 
-They are called future proof because they are designed to stay useful when the season changes.
+| Peserta | Hadir | Persetujuan / catatan |
+| --- | --- | --- |
+| v11.47 | TBD | TBD |
+| Vanny | TBD | TBD |
+| Pumpung | TBD | TBD |
+| Hendra | TBD | TBD |
+| Barkah | TBD | TBD |
 
-The future may bring new tools, new platforms, new communities, new problems, new families, new habits, new economies, new blockchains, and new AI systems.
+## 1. Catatan pembahasan dan keputusan
 
-BANANOW cannot control every season.
+| Topik | Ringkasan pendapat / keberatan | Keputusan | Approver | ID |
+| --- | --- | --- | --- | --- |
+| FDR-001–005 / Canon | TBD | TBD | TBD | D01 |
+| Mandat dan alur kerja | TBD | TBD | TBD | D02 |
+| MVP review & candidate | TBD | TBD | TBD | D03 |
+| Public repo, security, hosting, rights | TBD | TBD | TBD | D04 |
+| Phase 0 acceptance | TBD | TBD | TBD | D05 |
+| A/B/C dan funding | TBD | TBD | TBD | D06 |
 
-But BANANOW can prepare its soil.
+## 2. MVP candidate and review
 
-Future Proof Crops help BANANOW play, learn, and work across culture, media, education, parenting and family support, real-world programs, AI, and Web3.
+- SHA / branch: TBD
+- Vercel deployment ID / immutable URL: TBD
+- Pilot alias dan protection: TBD
+- Konten berizin untuk review: TBD
+- Review deadline dan feedback collector: TBD
+- Scope hold / tindakan keamanan disetujui: TBD
 
-## Na Now News
+## 3. Mandat dan action register
 
-**Na Now News** is BANANOW’s media and storytelling crop.
+| ID | Action / deliverable | PIC (satu nama) | Target WIB | Reviewer | Acceptance / evidence | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| ACT-01 | Canon revisi/ratifikasi | TBD | TBD | TBD | Versi dan approval | Pending |
+| ACT-02 | Candidate freeze dan technical closure brief | TBD | TBD | TBD | SHA/URL, tests, disposition | Pending |
+| ACT-03 | Konten/izin pilot | TBD | TBD | TBD | Daftar versi dan izin | Pending |
+| ACT-04 | Funding opportunity map | TBD | TBD | TBD | Relationship owner + next step | Pending |
+| ACT-05 | Workstream B resume decision | TBD | TBD | TBD | Otorisasi & creator review plan | Pending |
+| ACT-06 | Canonical record / sync report | TBD | TBD | TBD | GitBook link/version dan audience | Pending |
 
-It helps the LAND speak.
+## 4. Pertanyaan terbuka / konflik
 
-It can become a place for stories, updates, notes, reflections, articles, public memory, and digital culture.
+| ID | Hal belum disepakati | Opsi/bukti dibutuhkan | PIC | Decision due | Batas sementara |
+| --- | --- | --- | --- | --- | --- |
+| Q-01 | TBD | TBD | TBD | TBD | TBD |
 
-Na Now News is not just about being loud.
+## 5. Phase 0 decision
 
-It is about documenting the LAND while it grows.
+- Master Canon ratified version: TBD
+- F0-C01–C07 checked and recorded in [Phase 0 Acceptance](../project-management/phase-0-acceptance.md): TBD
+- Decision: TBD (ACCEPTED / CONDITIONAL / NOT ACCEPTED)
+- Syarat/keterbatasan dan gate berikut: TBD
+- Persetujuan v11.47 (tanggal/bukti): TBD
+- Technical acknowledgement Barkah: TBD
+- Next checkpoint: TBD
 
-A LAND without memory becomes confusing.
+## 6. Readback dan sinkronisasi
 
-A LAND with stories becomes easier to visit, understand, and return to.
+Catat siapa menyetujui atau keberatan secara eksplisit. Simpan rekaman/transkrip hanya jika pihak terkait mengizinkan; jangan unggah rahasia atau data anak. Link artefak Drive bila ada: TBD. Setelah meeting, v11.47 membawa catatan ke ruang strategis, memperbarui Decision Register, tracker dan Work Brief, lalu membagikan Synchronization Report versi disetujui. Jangan menerbitkan notulen internal ke GitBook publik tanpa penyaringan.
 
-## Skool Now
+***
 
-**Skool Now** is BANANOW’s education and program crop.
-
-It is where learning becomes more playful, practical, and alive.
-
-Skool Now can grow into learning programs, community classes, hobby-based education, sports programs, creative skills, and future “XYXYXYXYXYX" Skool Now” concepts.
-
-It connects naturally to the three BANANOW pillars:
-
-* Playing,
-* Learning,
-* Working.
-
-Skool Now is not only about classrooms.
-
-It is about giving people friendly ways to practice, fail safely, grow slowly, and build skills that can meet the real world.
-
-## Claps
-
-**Claps** is BANANOW’s parenting and family support crop.
-
-It belongs to the AI-aware side of the LAND.
-
-Claps explores how AI can support care, reflection, learning, and communication inside family life without replacing human responsibility.
-
-In BANANOW, family support is not treated as a side topic.
-
-It is part of the soil.
-
-Because the future is not only for builders, traders, founders, developers, or creators.
-
-The future is also for parents, children, caregivers, teachers, and families trying their best every day.
-
-## BANANOW NFT / Heads
-
-**BANANOW NFT / Heads** is BANANOW’s Web3 identity and community participation crop.
-
-BANANOW NFT is connected to Heads, the role for BANANOW NFT holders.
-
-This crop carries the banana on-chain as a collectible, cultural signal, community marker, and piece of digital memory.
-
-Holding a BANANOW NFT should be understood carefully.
-
-It is not a promise of profit.
-
-It is not a promise of revenue.
-
-It is not a promise of marketplace performance.
-
-It is not a guarantee of future benefits.
-
-It is a Web3 participation signal connected to the LAND and the FAMILY.
-
-Any access, activity, utility, or participation connected to BANANOW NFT should only be understood as official when it is clearly announced through official BANANOW channels.
-
-## Future Programs
-
-Future Proof Crops may also grow into other programs when the LAND is ready.
-
-They may involve sports, art, family activities, education, creative economy, Web3 literacy, AI literacy, or new forms that BANANOW has not named yet.
-
-A crop does not need to be forced.
-
-It needs the right season.
-
-The role of BANANOW is to keep the soil ready.
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
 
 ***
