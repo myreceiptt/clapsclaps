@@ -22,140 +22,66 @@ layout:
     visible: true
 ---
 
-# 👏 Funding & Partnership Playbook
+# 👏 CLAPS Funding & Partnership Playbook
 
-Earlier Crops are BANANOW seeds planted in earlier seasons.
+**ID:** CLAPS-FUND-001 · v0.1 · 9 Desember 2026 · PROPOSED operational plan
 
-They are not failed brands.
+## 1. Prinsip dan mandat
 
-They are not dead projects.
+CLAPS adalah bisnis berkelanjutan dengan dampak sosial sebagai prinsip utama. Pendanaan mempercepat milestone yang tervalidasi, bukan memaksa monetisasi data anak, partisipasi wajib, penggunaan karya tanpa izin, atau pertumbuhan yang bertentangan dengan DNA. Valuasi, saham, nominal ask, harga, revenue share, struktur legal dan instrumen belum disepakati. Ini kerangka persiapan, bukan penawaran efek atau partnership mengikat.
 
-They are not abandoned ideas.
+Pumpung dan Hendra memiliki mandat setara. Sepakati relationship owner per prospek, bukan hierarki. v11.47 mengoordinasikan strategi, produk dan asumsi keuangan. Vanny memvalidasi kebutuhan manusia, metode, kualitas dan dampak. Barkah menyediakan demo/bukti teknis. Komitmen material membutuhkan otorisasi manusia dan legal.
 
-They are part of the soil.
+## 2. Funding funnel
 
-Some Earlier Crops may stay quiet for a long time.
+| Step | Deliverable | Lead / support | Gate |
+| --- | --- | --- | --- |
+| 1. Evidence | Problem interviews, MVP demonstration, baseline & rights, pilot plan | Vanny/v11.47/Barkah | Bukti jujur, tidak melampaui hasil tes |
+| 2. Business hypothesis | Segmen, willingness to pay, monetisasi, cost drivers | Pumpung/Hendra + v11.47 | Asumsi ditandai, traction tidak dibuat-buat |
+| 3. Financial plan | Cost, runway, milestone budget, skenario, unit economics | v11.47 + business leads | Approve budget/ask setelah data |
+| 4. Partner map | Prospect list, fit, hipotesis instrumen, contact owner | Pumpung/Hendra | No duplicate outreach |
+| 5. Funding kit | Canonical narrative dan versi sesuai audience | Core Leadership | Review konten, IP, legal dan klaim |
+| 6. Outreach | Intro, meeting, pertanyaan, feedback, next action | Relationship owner | Gunakan materi approved |
+| 7. Due diligence / negotiation | Data room, risiko, term discussion, decision log | PIC + authorized leadership/legal | No commitments without approval |
+| 8. Execution | Signed agreement, budget, reporting, milestone | Authorized humans | Review legal/finance |
 
-Some may return when the LAND needs them.
+Kategori potensial (bukan approved terms): strategic commercial partnership; sponsorship/CSR untuk aktivitas pendidikan yang selaras; grants atau impact funding; equity/convertible investment setelah struktur legal; paid institutional pilot setelah readiness. Hak dan kewajiban tiap skema berbeda. Evaluasi kelayakan, pembatasan, deliverable, risiko, kontrol, return dan aturan hukum.
 
-Some may merge into new Crops.
+## 3. Funding kit contents
 
-Some may simply remain as roots, references, and memory.
+| Artifact | Owner proposed | Evidence needed |
+| --- | --- | --- |
+| Executive summary dan master pitch | v11.47 + business leads | Approved Canon, masalah dan target user |
+| Product demo | Barkah + v11.47 | Pinned candidate, safe data, truthful stage |
+| Philosophy / impact brief | Vanny | Framework, content provenance, pilot measures |
+| Business model / market | Pumpung/Hendra | Research/interviews, hipotesis eksplisit |
+| AI & creative economy brief | v11.47 + Vanny | Skill PoC status, rights, safety, attribution |
+| Financial plan / use of funds | v11.47 + business leads | Actual spend, asumsi tenaga/biaya, runway, milestone |
+| Team dan governance | Core Leadership | Peran/mandat approved, bukan jabatan rekaan |
+| Risk, trust, legal & IP | Core Leadership + appropriate specialists | Rights, privacy, hosting, corporate/regulatory review |
+| Ask & next step | Authorized leadership | Approved amount/instrument/conditions; sebelum itu discovery meeting |
 
-That is okay.
+Pitch deck: origin/problem → target user → product experience → differentiator/metode manusia → MVP evidence → AI/creator economy roadmap → impact & safety → market/model hypotheses → economics/roadmap → team → ask & use of funds (hanya jika disetujui). Simpan deck/artefak di Drive; canonical narrative/version/status/approval di GitBook. Siapkan public summary dan restricted due-diligence pack.
 
-A LAND does not throw away its roots just because a new season has started.
+## 4. Partnership/funding door dalam CLAPS — usulan
 
-Earlier Crops help explain where BANANOW came from, what it tried, what it cared about, and how its language became what it is today.
+Potential public page: penjelasan CLAPS, stage saat ini, impact thesis, kategori partnership, demo link, inquiry/contact, privacy notice. Path terpisah misalnya `/partners` setelah scope/review; bukan pintu parenting ketujuh atau interupsi family experience. Tidak memuat pengumpulan pembayaran, penawaran efek publik, janji return, jurnal personal atau angka keuangan terbatas. Private data room untuk calon mitra yang sesuai. Validasi audience/terms, legal compliance, rights, privacy dan deployment eligibility; assign Barkah hanya setelah Work Brief approved. Tidak diimplementasikan dalam MVP hold.
 
-## 90’s Vibes
+## 5. Funding pipeline (internal)
 
-**90’s Vibes** is an Earlier Crop about voice, nostalgia, noise, and community energy.
+| Prospect ID | Organization / fit | Category | Relationship owner | Stage | Last contact | Next action & date | Evidence/material version | Blocker/approval |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P-001 | TBD | TBD | TBD | Identified | — | TBD | TBD | TBD |
 
-It carries the spirit of speaking up, singing, chatting, sharing, laughing, and not staying silent.
+Stages: identified → qualified → introduced → meeting → diligence → negotiation → approved/declined/on hold → agreement (only after signing). Jangan publikasikan kontak privat, terms, diligence, pipeline ke GitBook publik. Share redacted aggregate counts jika disetujui. Satu row per opportunity, bukan per pesan. Catat setiap janji/next step; dana aktual diterima dipisahkan dari pipeline potential.
 
-In the LAND, 90’s Vibes represents the playful memory of people making noise together before everything became too polished.
+## 6. First meeting outputs
 
-It is the crop of warm chaos.
-
-The kind of chaos that reminds people they are still alive.
-
-## Dermaga Web3
-
-**Dermaga Web3** is an Earlier Crop about arrival, crossing, and translation.
-
-A dermaga is a dock.
-
-A place where people arrive before they enter a new land.
-
-This Crop carries the idea of becoming a bridge between Web2 and Web3 communities.
-
-It is for people who are curious about blockchain, wallets, NFTs, digital ownership, and decentralized participation, but still need a friendly place to stand before entering deeper waters.
-
-Dermaga Web3 may be quiet now, but its bridge spirit remains part of BANANOW’s Future Literacy Layer.
-
-## Class Now
-
-**Class Now** is an Earlier Crop about intimate learning.
-
-It carries the idea of a room where people can talk about life, love, technology, creativity, and community.
-
-That room can exist online.
-
-It can exist in a physical space.
-
-It can exist as a small class, a workshop, a circle, or a conversation.
-
-Class Now helped plant the idea that BANANOW should not only entertain people.
-
-BANANOW should also help people learn.
-
-That seed continues to live inside Skool Now and future education programs.
-
-## InAMotion
-
-**InAMotion** is an Earlier Crop about creative movement.
-
-It carries the idea of a creative agency, production support, brand support, and services for people or entities that need help turning ideas into visible form.
-
-InAMotion reminds BANANOW that creativity is not only expression.
-
-Creativity is also work.
-
-It needs coordination, execution, visual language, planning, delivery, and care.
-
-Even if this Crop is not always active on the surface, its motion remains inside BANANOW’s creative economy direction.
-
-## Agent Now
-
-**Agent Now** is an Earlier Crop about coordination.
-
-It carries the idea of connecting people, demand, talent, execution, and opportunity.
-
-Not every creative person wants to manage everything alone.
-
-Not every opportunity arrives in a clean shape.
-
-Agent Now represents the operator layer: the work of matching needs with people, tasks with capacity, and ideas with execution.
-
-In the LAND, this Crop reminds BANANOW that community also needs coordination.
-
-Vibes are not enough.
-
-Someone still needs to water the field.
-
-## NOTA’s Department
-
-**NOTA’s Dept.** is an Earlier Crop about systems, strategy, technology, Web3 research, AI-aware thinking, and deeper reflection.
-
-It carries the engine room energy.
-
-The place where BANANOW can think about infrastructure, philosophy, blockchain, digital identity, AI, community design, and the strange relationship between humans and machines.
-
-This Crop reminds the LAND that playful does not mean shallow.
-
-A banana can be funny and still carry a serious system inside it.
-
-NOTA’s Dept. may appear as research, strategy, technical support, experimental writing, or a quiet backroom where difficult things are made readable.
-
-## Earlier Does Not Mean Finished
-
-Earlier Crops are not the opposite of Future Proof Crops.
-
-They are the soil beneath them.
-
-Na Now News, Skool Now, Claps, BANANOW NFT / Heads, and future programs do not appear from nothing.
-
-They grow from earlier experiments.
-
-They grow from earlier language.
-
-They grow from earlier mistakes, jokes, trials, unfinished thoughts, and strange little seeds.
-
-Earlier does not mean finished.
-
-Earlier means planted before.
-
-And what was planted before may still feed what grows next.
+Pumpung dan Hendra mengusulkan kategori prospek, 2–3 peluang masing-masing jika tersedia, split relationship owners, kebutuhan evidence, dan tanggal realistis. Vanny menjelaskan apa yang dapat didemonstrasikan/diukur etis; Barkah demo yang stabil; v11.47 budget/ask yang belum dapat ditentukan. Sepakati checkpoint. Tidak perlu melakukan pitch atau menghimpun dana malam ini. Funding kit acceptance membutuhkan review Core Leadership dan klaim approved, bukan selesai deck saja.
 
 ***
+
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
+
+***
+
