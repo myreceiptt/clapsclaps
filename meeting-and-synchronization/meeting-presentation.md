@@ -1,7 +1,6 @@
 ---
 description: >-
-  This map is not a rigid corporate chart. It is a living way to understand how
-  BANANOW grows.
+  CLAPS lahir dari pengasuhan sadar. Dari pengalaman keluarga, CLAPS bertumbuh menjadi ruang bagi manusia untuk belajar, berubah, dan saling menemukan sepanjang hidup.
 layout:
   width: default
   title:
@@ -24,139 +23,163 @@ layout:
     visible: true
 ---
 
-# 👏 Meeting Presentation
+# 👏 CLAPS — Foundation & Core Leadership Alignment
 
-The LAND grows through a simple map:
+**9 Desember 2026 · A BANANOW Land Project**
 
-**Roots → Mission → Crops → FAMILY → Future Literacy Layer (Web3 & AI) → Real-World and Digital Programs**
+**Discussion material · v0.1 · Ratification pending**
 
-This map is not a rigid corporate chart.
+> People first. Technology as a tool. Trust always.
 
-It is a living way to understand how BANANOW grows.
+---
 
-## 1. Roots
+## 01 — Why CLAPS exists
 
-The Roots are the first seeds, memories, experiments, stories, and earlier seasons that shaped BANANOW.
+CLAPS lahir dari pengasuhan sadar. Dari pengalaman keluarga, CLAPS bertumbuh menjadi ruang bagi manusia untuk belajar, berubah, dan saling menemukan sepanjang hidup.
 
-Some roots are visible.
+**Akar → Sumber → Mesin → Pintu → Ruang**
 
-Some roots stay under the soil.
+Pengasuhan sadar → Pengalaman keluarga → Proses CLAPS → Program pilihan → A Place for Humans.
 
-But every healthy LAND needs roots before it can grow new Crops.
+**Pertanyaan untuk kita:** apakah ini tetap menjadi arah yang kita jaga bersama?
 
-The Earlier Crops belong here too. They may be quiet now, but they still feed the soil.
+---
 
-## 2. Mission
+## 02 — Our foundational choices
 
-BANANOW grows through three mission pillars:
+| Pilihan | Arah yang dibawa untuk ratifikasi |
+| --- | --- |
+| Kedudukan | Unit produk BANANOW Land, entitas kemudian |
+| Kreator | Kepemilikan karya tetap pada kreator; CLAPS memperoleh lisensi |
+| Pengguna awal | Orang tua/pendamping anak SD |
+| Desember 2026 | MVP Pilot + AI Skill PoC + Funding Kit |
+| Ekonomi | Bisnis berkelanjutan, dampak sosial sebagai prinsip utama |
 
-* **Playing**
-* **Learning**
-* **Working**
+---
 
-Playing keeps the LAND curious.
+## 03 — Rumah dengan Enam Pintu
 
-Learning keeps the LAND awake.
+| Pintu | Kebutuhan |
+| --- | --- |
+| Ruang Renungan | Ruang refleksi |
+| Reflection Cards | Membuka dialog |
+| Response Journal | Menyimpan dan meninjau pengalaman |
+| Learning Camps | Melihat proses berpikir dan belajar |
+| Smart Happy Menu | Kehadiran dan kebersamaan |
+| Open Thinking | Menilai klaim, bukti dan pendapat |
 
-Working keeps the LAND useful.
+Program adalah pintu, bukan jenjang wajib. Berbagi adalah pilihan.
 
-Together, they protect BANANOW from becoming only entertainment, only education, only technology, or only business.
+**Demo:** [MVP Preview](https://claps-pilot-clapsoioi.vercel.app/) — kandidat final untuk review dikonfirmasi Barkah dalam meeting.
 
-BANANOW needs all three.
+---
 
-## 3. Crops
+## 04 — Where we grow
 
-Crops are BANANOW’s brands, programs, media, tools, and experiments.
+**Human experience → Human-created Skill → AI-assisted execution → Human and economic value**
 
-Some Crops are Future Proof Crops.
+- AI mendampingi manusia; bukan menggantikan orang tua.
+- Metode manusia dapat menjadi Skill terstruktur, diuji, dilisensikan dan diberi atribusi.
+- Potensi ekonomi: program, subscription, Skill, kemitraan, Agent terkurasi.
+- Data pribadi keluarga dan anak bukan komoditas.
 
-Some Crops are Earlier Crops.
+Genesis Skill candidate: Math Logic Navigation (Mrs. Vanny). Workstream B tetap paused sampai dibuka kembali dengan otorisasi. Belum ada model experiment atau lisensi komersial.
 
-Some may grow loudly.
+---
 
-Some may stay quiet in the soil.
+## 05 — Where we stand
 
-Some may return in a new form.
+Snapshot pemeriksaan 8 Desember 2026:
 
-The Crops are how BANANOW turns its mission into visible activity.
+- GitHub, Vercel dan Supabase independen; MVP source dan Preview tersedia.
+- PWA iPhone: pengujian ulang lulus menurut laporan Barkah.
+- Foundation: **12/14 milestone (85,7%)**; acceptance belum.
+- Git-triggered deployment masih blocked pada pemeriksaan terakhir; CLI Preview READY.
+- Hal yang harus ditangani: branch/deployment policy, security view, izin konten, kelayakan hosting, Android dan UAT sesuai gate.
 
-## 4. FAMILY
+Ini bukan persentase produk selesai, dan bukan Production approval.
 
-The FAMILY is the human layer of BANANOW.
+---
 
-It includes:
+## 06 — Who does what
 
-* **Sprouts** — newcomers and curious visitors.
-* **Lovers** — active supporters and warm community members.
-* **Heads** — BANANOW NFT holders and Web3 identity participants.
-* **Farmers** — caretakers and operators of the LAND.
+| Manusia | Mandat |
+| --- | --- |
+| Prof. NOTA v11.47 | Product, Technology, AI, Infrastructure & Innovation |
+| Vanny | Philosophy, Parenting Methodology, Programs & Content |
+| Pumpung | Business Development, Partnerships & Creative Economy |
+| Hendra | Business Development, Partnerships & Creative Economy (setara Pumpung) |
+| Barkah | Technical execution, langsung di bawah v11.47 |
 
-These roles are participation signals, not a rigid hierarchy.
+AI membantu riset, desain, audit, keputusan dan dokumentasi. Otorisasi dan tanggung jawab tetap pada manusia. Mandat ini belum menetapkan direksi atau ekuitas hukum.
 
-People may enter, move, rest, return, help, learn, or grow in different ways.
+---
 
-## 5. Future Literacy Layer (Web3 & AI)
+## 07 — How we work together
 
-BANANOW does not only play, learn, and work around blockchain.
+**SIT. TALK. ACTION. REPEAT.**
 
-BANANOW also plays, learns, and works around AI.
+Diskusi → keputusan → catatan → sinkronisasi → penugasan → eksekusi → bukti → acceptance → iterasi.
 
-That is why the LAND uses the term **Future Literacy Layer (Web3 & AI)**.
+| Ruang | Fungsi |
+| --- | --- |
+| GitBook | Canonical record / pegangan |
+| Google Drive | Artifact repository |
+| WhatsApp | Diskusi, feedback, sinkronisasi |
+| GitHub aplikasi | Source dan pekerjaan teknis |
+| Vercel / Supabase | Runtime, deployment, backend |
+| v11.47 + AI | Strategic working space |
 
-This layer has three connected parts:
+Satu PIC per pekerjaan; satu sumber kebenaran per jenis informasi; satu relationship owner per mitra. Hak akses sesuai audience.
 
-### AI Literacy
+---
 
-AI helps people think, create, process, learn, assist, and care.
+## 08 — December roadmap
 
-In BANANOW, AI is not treated as a replacement for humans.
+| Workstream | Next |
+| --- | --- |
+| A — Product | Pin kandidat, review, security/content closure, pilot readiness |
+| B — Intelligence | Resume authorization, creator review, eksperimen dan PoC |
+| C — Business | Partner map, model bisnis, evidence dan funding kit |
 
-AI is treated as a tool that can support creativity, education, family care, writing, reflection, organization, and everyday learning when used responsibly.
+A/B/C dapat berjalan paralel setelah mandate/gate disetujui. Marketplace, monetisasi penuh dan Agent ecosystem bukan syarat MVP.
 
-### Web3 Literacy
+---
 
-Web3 and blockchain help people verify, own, record, coordinate, and decentralize participation.
+## 09 — One funding strategy
 
-In BANANOW, Web3 is not treated as a shortcut to profit.
+Bukti kebutuhan dan manfaat → model bisnis → kebutuhan dana → funding kit → calon mitra → due diligence → keputusan → eksekusi.
 
-Web3 is treated as a way to understand wallets, NFTs, digital identity, on-chain memory, ownership signals, transparent records, and community participation.
+- Pumpung dan Hendra membagi peluang serta PIC.
+- Vanny menyediakan dasar metodologi dan dampak.
+- Barkah menyediakan demo dan bukti teknis.
+- v11.47 menyelaraskan narasi, strategi dan anggaran bersama leadership.
 
-### Human Literacy
+Halaman partnership/funding terintegrasi ke webapp adalah usulan, bukan scope MVP saat ini. Tidak ada ask, terms, valuasi, ekuitas atau janji return sebelum disetujui dan ditinjau legal.
 
-Technology needs soil.
+---
 
-Human literacy keeps BANANOW grounded in care, dignity, creativity, responsibility, family, and real-world usefulness.
+## 10 — What we decide tonight
 
-Without human literacy, AI becomes noise.
+1. Canon dan foundational decisions: setuju, revisi atau tunda dengan alasan.
+2. Mandat masing-masing, decision rights dan sistem dokumentasi.
+3. Kandidat MVP, batas internal review dan target feedback.
+4. Disposition setiap temuan Foundation, termasuk public repo pre-publication gate.
+5. Phase 0: ACCEPTED, CONDITIONAL atau NOT ACCEPTED berdasarkan bukti.
+6. Pekerjaan A/B/C: deliverable, PIC, reviewer, deadline dan checkpoint berikut.
 
-Without human literacy, Web3 becomes hype.
+**Read back every decision. No assumption of agreement.**
 
-BANANOW keeps the banana in the hand, not just on the chain.
+Catatan hasil aktual: [Meeting Record](meeting-record.md).
 
-## 6. Real-World and Digital Programs
+---
 
-The LAND grows in both the 0101 Universe and the Universe of Reality.
+# A Place for Humans
 
-In the 0101 Universe, BANANOW can grow through websites, media, articles, AI tools, NFTs, wallets, communities, and digital records.
+*People first. Technology as a tool. Trust always.*
 
-In the Universe of Reality, BANANOW can grow through classes, events, sports, family programs, creative production, and community activities.
+***
 
-The goal is not to escape reality.
-
-The goal is to let both universes help each other.
-
-## 7. Funding and Treasury Principle
-
-The Green Print does not define tokenomics, revenue promises, profit share, financial returns, or guaranteed NFT utility.
-
-Any future financial mechanism, marketplace activity, treasury structure, or reward system must be communicated clearly through official channels when it exists and is ready.
-
-For now, the principle is simple:
-
-BANANOW should grow carefully.
-
-Resources should be handled responsibly.
-
-The LAND should stay playful without becoming careless.
+P.S. Read this document freely for information and guidance. Do not redistribute or restate—no quotes, summaries, paraphrases, or derivatives—without prior written permission from [**Prof. NOTA**](https://nota.endhonesa.com/). Sharing the link is allowed. So, share the link, not the text. Do not discuss or re-tell the contents in any form—written, spoken, or recorded—without prior written permission.
 
 ***
